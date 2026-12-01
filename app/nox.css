@@ -31,4 +31,12 @@ h1{font-size:clamp(40px,8vw,84px);line-height:1;letter-spacing:-.02em;font-weigh
 footer{padding-top:40px;padding-bottom:56px;margin-top:40px;border-top:1px solid var(--linea);font-size:14px;color:var(--gris)}
 footer a{margin-right:18px}
 .legal{max-width:46em;font-size:12px}
+/* Los rollos: la etiqueta de la casa, su sigla y, en claro, la película en la que se basa. */
+.rollos ul{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 28px}
+.rollos li{display:flex;gap:14px;align-items:center;padding:16px 0;border-top:1px solid var(--linea)}
+.rollos li img{flex:0 0 52px;border-radius:6px}
+.rollos b{display:block;font-weight:600;letter-spacing:.06em}
+.rollos b span{font:500 15px ui-monospace,"SF Mono",Menlo,monospace;color:var(--gris);margin-left:4px}
+.rollos em{display:block;font-style:normal;font-size:14px;color:var(--hueso)}
+.rollos small{display:block;font-size:13px;color:var(--gris)}
 @media(max-width:720px){.datos{grid-template-columns:repeat(2,1fr)}.hero{padding-top:32px;padding-bottom:36px}}
