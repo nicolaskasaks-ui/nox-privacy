@@ -40,3 +40,11 @@ footer a{margin-right:18px}
 .rollos em{display:block;font-style:normal;font-size:14px;color:var(--hueso)}
 .rollos small{display:block;font-size:13px;color:var(--gris)}
 @media(max-width:720px){.datos{grid-template-columns:repeat(2,1fr)}.hero{padding-top:32px;padding-bottom:36px}}
+/* Diez idiomas: la lista vive abajo, en una línea; arriba solo se nombra el actual y se baja a ella. */
+.idiomas{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 18px}
+.idiomas a{text-decoration:none}
+.idiomas a[aria-current]{color:var(--hueso)}
+/* El CJK no se condensa ni se aprieta: sin eso los titulares se empastan. */
+:lang(ja) h1,:lang(ko) h1,:lang(zh) h1,:lang(ja) h2,:lang(ko) h2,:lang(zh) h2{letter-spacing:0;line-height:1.2;font-stretch:normal}
+:lang(ja) h1,:lang(ko) h1,:lang(zh) h1{font-size:clamp(30px,7.6vw,72px)}
+:lang(ja) h1,:lang(ja) h2{word-break:auto-phrase}:lang(ko){word-break:keep-all}
