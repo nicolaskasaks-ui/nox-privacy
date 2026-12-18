@@ -280,6 +280,7 @@ def pagina(L):
   <p><a href="{priv}">{e(t['privacidad'])}</a> <a href="{up}support.html">{e(t['soporte'])}</a></p>
   <p class="legal">{e(t['legal'])}</p>
 </footer>
+<script data-goatcounter="https://noxcamera.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 '''
